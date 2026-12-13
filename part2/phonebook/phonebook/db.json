@@ -1,0 +1,55 @@
+{
+  "persons": [
+    {
+      "name": "Arto Hellas",
+      "number": "040-123456",
+      "id": "1"
+    },
+    {
+      "name": "Ada Lovelace",
+      "number": "39-44-5323523",
+      "id": "2"
+    },
+    {
+      "name": "Dan Abramov",
+      "number": "12-43-234345",
+      "id": "3"
+    },
+    {
+      "name": "Mary Poppendieck",
+      "number": "39-23-6423122",
+      "id": "4"
+    },
+    {
+      "name": "mano",
+      "number": "8775",
+      "id": "rL8W68yZghI"
+    },
+    {
+      "name": "ankit",
+      "number": "976692",
+      "id": "m2jJ0v6Scgw"
+    },
+    {
+      "name": "gurprit",
+      "number": "678542",
+      "id": "2Zm6bjj6mjM"
+    },
+    {
+      "name": "fhg",
+      "number": "35869",
+      "id": "1tiyHsfq4jI"
+    },
+    {
+      "name": "vdv",
+      "number": "5234",
+      "id": "amlNe6isBJk"
+    },
+    {
+      "name": "niry",
+      "number": "432",
+      "id": "fbz5LoqIUmo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
